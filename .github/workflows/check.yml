@@ -37,7 +37,7 @@ jobs:
 
       - name: Store Cypress screenshots
         if: always()
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         with:
           name: screenshots
           path: cypress/screenshots
